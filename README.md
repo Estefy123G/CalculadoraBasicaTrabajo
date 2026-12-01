@@ -95,4 +95,4 @@ Con los valores `10` y `8`, al presionar el botón `×` el resultado mostrado es
 
 ## Autor
 
-Proyecto desarrollado como práctica de **.NET MAUI** con C# y XAML.
+ESTEFINAI SALGADO LA TONTA
