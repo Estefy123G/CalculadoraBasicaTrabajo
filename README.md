@@ -95,4 +95,4 @@ Con los valores `10` y `8`, al presionar el botón `×` el resultado mostrado es
 
 ## Autor
 
-ESTEFINAI SALGADO LA TONTA
+Proyecto Realizado por: Estefania Salgado
